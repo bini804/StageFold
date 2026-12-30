@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StageFold</title><link rel="stylesheet" href="style.css">
+<main><header><b>◒ StageFold</b><span>PROGRAMMING &nbsp; / &nbsp; 01</span><button id="reset">Restore sample</button><button id="save" disabled>Run sheet</button></header>
+<section class="hero"><div><small>FESTIVAL PLANNER &nbsp; • &nbsp; 16:00 — 22:00</small><h1>Set the lineup.</h1></div>
+<svg viewBox="0 0 380 130" aria-hidden="true"><g fill="#20211e"><circle cx="180" cy="65" r="64"/><path d="M0 65L68 0V37L105 0V130L68 93V130Z"/></g><g stroke="#ff613e" fill="none" stroke-width="2"><circle cx="180" cy="65" r="55"/><circle cx="180" cy="65" r="47"/><circle cx="180" cy="65" r="39"/><circle cx="180" cy="65" r="31"/></g><circle fill="#f9e785" cx="180" cy="65" r="22"/><circle cx="180" cy="65" r="5"/><path fill="#fceaa3" d="M310 0L322 44L358 14L344 55L380 65L344 75L358 116L322 86L310 130L298 86L262 116L276 75L240 65L276 55L262 14L298 44Z"/></svg></section>
+<section class="columns"><aside><div class="bar"><h2>Acts</h2><button id="undo" disabled>Undo edit</button></div>
+<p>One row per act. Enter name, demand, hours, first slot, last slot, crew and genre. Slots 1–6 include both ends.</p>
+<textarea aria-label="Act list" id="acts" spellcheck="false"></textarea>
+<h3>Venue capacities</h3><div id="caps"></div>
+<label class="range">Genre clash cost <b id="cost">80</b><input id="penalty" type="range" min="0" max="500" step="10" value="80"></label>
+<button class="red" id="solve">Optimize schedule</button></aside>
+<article><div class="bar"><h2>Running order</h2><button id="unlock">Clear locks</button></div>
+<p id="info" role="status"></p><div id="stats"></div>
+<div id="grid"></div><p id="help">Select an act to lock its stage and time before optimizing again.</p>
+<div id="issues"></div></article></section>
+</main><script src="engine.js"></script><script src="app.js"></script></html>
